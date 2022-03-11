@@ -1,15 +1,28 @@
-## Image Histogram
+## #1 Image Histogram
 
-## Color Jitter transformation
+## #2 Color Jitter transformation
  
-## Download results buttons
+## #3 Download results buttons
 
-Usage
+### Download plot in CSV format<br>
 
-Download plot in csv format<br>
-Downlod plot in png format
-![issue3](https://user-images.githubusercontent.com/25911479/157882176-a117c872-6e9c-4a54-8537-1757374444a4.png)
+* Choose a model
+* Choose an image
+* Start the classifier
+* Wait for plot to appear
+* Click `Download Result` button
+
+### Downlod plot in PNG format<br>
+
+* Choose a model
+* Choose an image
+* Start the classifier
+* Wait for plot to appear
+* Click `Download Plot` button
+
+![issue3](https://user-images.githubusercontent.com/25911479/157885579-e3d96a7d-1f48-45c6-be1f-a4b0c0d543ec.png)
 
 
-## Upload image button
+
+## #4 Upload image button
 
