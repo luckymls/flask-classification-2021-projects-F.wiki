@@ -1,1 +1,0 @@
-Features introduced, improvements, attach screenshots, usage instructions etc [...]
