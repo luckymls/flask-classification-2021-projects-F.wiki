@@ -1,3 +1,8 @@
-Welcome to the flask-classification-2021-projects-F wiki!
+# FLASK CLASSIFICATION DOCUMENTATION
 
-THIS IS A TEST OF DOCUMENTATION
+***
+
+**Download plot in csv format**<br>
+**Downlod plot in png format**
+
+***
