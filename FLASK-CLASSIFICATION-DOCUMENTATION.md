@@ -10,7 +10,6 @@
 * The next page will show the modified image
  
 ![selector](https://user-images.githubusercontent.com/73106198/157915313-79af71fd-276a-4265-8dcd-9774817e49ea.png)
-![Transformationà](https://user-images.githubusercontent.com/73106198/157915324-3d47d614-1e40-4900-89a9-d1170296bf9a.png)
 
 ## #3 Download results buttons
 
