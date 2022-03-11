@@ -3,10 +3,10 @@
 ## #2 Color Jitter transformation
 * Choose an image
 * Choose the jitter settings:
-    1 Brightness [0,1]
-    2 Saturation [0,1]
-    3 Hue [0,0.5]
-    4 Contrast [0,1]
+    *  Brightness [0,1]
+    *  Saturation [0,1]
+    *  Hue [0,0.5]
+    *  Contrast [0,1]
 * The next page will show the modified image
  
 ## #3 Download results buttons
