@@ -1,6 +1,16 @@
 ## #1 Image Histogram
 
+* Click on Histogram Service on top nav bar
+* Choose an image
+* Click submit button
+* Get histogram of image
+
+![issue1](https://user-images.githubusercontent.com/25911479/159496995-d627d863-56fd-4178-838c-699eebd066c0.png)
+
+
+
 ## #2 Color Jitter transformation
+
 * Choose an image
 * Choose the jitter settings:
     *  Brightness [0,1]
@@ -21,7 +31,7 @@
 * Wait for plot to appear
 * Click `Download Result` button
 
-### Downlod plot in PNG format<br>
+### Download plot in PNG format<br>
 
 * Choose a model
 * Choose an image
@@ -33,4 +43,11 @@
 
 
 ## #4 Upload image button
+
+* Click on Try with uploaded image
+* Choose an image
+* Submit image to the classifier
+* Wait for data to appear
+
+![issue4](https://user-images.githubusercontent.com/25911479/159496385-af06b2ae-632f-4aaa-b414-802ee1286c32.png)
 
